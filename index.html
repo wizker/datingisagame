@@ -1,1 +1,318 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dating Is a Game · Charlotte's Game by Tai Odunsi</title>
+<meta name="description" content="Play the game. Avoid the games. Charlotte's Game by Tai Odunsi explains the secret strategies of modern dating, why we play them, and how to disarm the battle of the sexes.">
+<link rel="canonical" href="https://datingisagame.com/">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="apple-touch-icon" href="images/favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://datingisagame.com/">
+<meta property="og:title" content="Dating Is a Game · Charlotte's Game by Tai Odunsi">
+<meta property="og:description" content="Play the game. Avoid the games. The secret strategies of modern dating, why we play them, and how to disarm the battle of the sexes.">
+<meta property="og:image" content="https://datingisagame.com/images/charlottes-game-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+:root{
+  --ink:#1f1e1a; --paper:#f6f3ea; --sand:#e9e4d4; --muted:#5a564b; --body:#38362e;
+  --green:#1b7a43; --red:#c4311f; --blue:#2f55c9; --purple:#6b3fb8;
+  --pad:clamp(16px,5vw,72px); --sec:clamp(56px,7vw,96px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'Inter',system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.55;-webkit-text-size-adjust:100%}
+a{color:inherit}
+a:hover{opacity:.85}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif;text-wrap:balance}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.lead{font-size:18px;color:var(--body)}
+.h2{margin:12px 0 16px;font-size:clamp(32px,5vw,52px);line-height:1.05}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--ink)}
+.btn-dark{background:var(--ink);color:var(--paper)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.g{color:var(--green)} .r{color:var(--red)}
 
+/* NAV */
+nav{position:sticky;top:0;z-index:10;background:var(--paper);padding:12px var(--pad);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;border-bottom:2px solid var(--ink)}
+.brand{display:flex;align-items:center;gap:10px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px;letter-spacing:.02em;text-decoration:none;text-transform:uppercase}
+.brand img{width:40px;height:40px}
+.brand span{color:var(--blue)}
+.links{display:flex;flex-wrap:wrap;gap:0 24px;font-size:15px;font-weight:500}
+.links a{text-decoration:none;padding:8px 0}
+
+/* HERO */
+.hero{padding:clamp(40px,7vw,96px) var(--pad);display:flex;flex-wrap:wrap;align-items:center;gap:48px}
+.hero-copy{flex:1 1 440px;min-width:0;max-width:680px}
+.hero h1{margin:20px 0 0;font-weight:700;font-size:clamp(42px,7vw,88px);line-height:1;letter-spacing:-.02em}
+.hero p{margin:28px 0 0;font-size:clamp(17px,2vw,20px);max-width:560px;color:var(--body)}
+.hero-art{flex:1 1 300px;min-width:0;display:flex;justify-content:center}
+.hero-art img{width:100%;max-width:400px;height:auto}
+
+/* PILLARS */
+.pillars{padding:0 var(--pad) var(--sec)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px}
+.card{border:2px solid var(--ink);border-radius:14px;padding:28px;background:#fff}
+.card .num{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:13px;letter-spacing:.14em}
+.card h3{margin:10px 0 8px;font-size:24px}
+.card p{margin:0;color:var(--body)}
+
+/* BOARD */
+.board{background:var(--ink);color:var(--paper);padding:var(--sec) var(--pad)}
+.board .eyebrow{color:#b9b4a5}
+.board .lead{color:#d6d1c2;margin:0}
+.zones{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px;margin-top:40px}
+.zone{background:#2a2923;border:2px solid;border-radius:14px;padding:24px}
+.zone .name{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:24px}
+.zone .base{font-size:13px;text-transform:uppercase;letter-spacing:.1em;color:#b9b4a5;margin:4px 0 12px}
+.zone p{margin:0;color:#d6d1c2}
+
+/* STRATEGIES */
+.strategies{padding:var(--sec) var(--pad)}
+.tag{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;border:2px solid;border-radius:999px;padding:3px 12px}
+.tag.red{color:#a3281a;border-color:var(--red)}
+.tag.green{color:#1b6a3b;border-color:var(--green)}
+.strategies .card h3{margin-top:16px}
+
+/* PLAY */
+.play{background:var(--sand);padding:var(--sec) var(--pad);display:flex;flex-wrap:wrap;gap:48px;align-items:center}
+.play-copy{flex:1 1 380px;min-width:0;max-width:560px}
+.demo-wrap{flex:1 1 340px;min-width:0;max-width:460px;width:100%}
+.demo{background:#fff;border:2px solid var(--ink);border-radius:18px;padding:24px}
+.demo .lvl{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--purple)}
+.demo .scene{margin:14px 0 20px;font-size:18px;line-height:1.5}
+.demo .choices{display:flex;gap:12px}
+.demo button{flex:1;min-height:52px;color:#fff;font:600 16px 'Inter',sans-serif;border-radius:12px;cursor:pointer;border:2px solid}
+.demo .b-red{background:var(--red);border-color:var(--red)}
+.demo .b-green{background:var(--green);border-color:var(--green)}
+.demo button[disabled]{opacity:.35;cursor:default}
+.demo button.picked{opacity:1;outline:3px solid var(--ink);outline-offset:2px}
+.demo .result{margin-top:16px;padding:14px 16px;background:var(--paper);border-radius:10px;font-size:15px;color:var(--body)}
+.demo .again{margin-top:10px;background:none;border:0;color:var(--ink);font:600 14px 'Inter',sans-serif;text-decoration:underline;cursor:pointer;padding:6px 0;min-height:auto;flex:none}
+
+/* BOOK */
+.book{padding:var(--sec) var(--pad);display:flex;flex-wrap:wrap;gap:56px;align-items:center}
+.cover{flex:0 1 300px;width:100%;max-width:300px;margin:0 auto}
+.cover img{width:100%;height:auto;border:2px solid var(--ink);border-radius:6px;box-shadow:10px 10px 0 var(--ink)}
+.book-copy{flex:1 1 380px;min-width:0;max-width:600px}
+.book-copy .sub{font-family:'Space Grotesk',sans-serif;font-weight:500;font-size:20px;line-height:1.35;margin:0 0 16px}
+.book-copy p{margin:0 0 16px}
+
+/* ABOUT */
+.about{background:#fff;border-top:2px solid var(--ink);padding:var(--sec) var(--pad)}
+.about-inner{max-width:640px}
+.about h2{margin:12px 0 16px;font-size:clamp(30px,4vw,44px);line-height:1.08}
+.about p{margin:0}
+
+footer{background:var(--ink);color:#b9b4a5;padding:32px var(--pad);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px;font-size:14px}
+
+@media (max-width:600px){
+  .links{gap:0 18px;font-size:14px}
+  .brand{font-size:17px}
+  .brand img{width:34px;height:34px}
+  .btns .btn{flex:1 1 100%}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a class="brand" href="#top"><img src="images/dating-is-a-game-logo.png" alt="">Dating <span>is a</span> Game</a>
+  <div class="links">
+    <a href="#book">The Book</a>
+    <a href="#board">The Board</a>
+    <a href="#strategies">Strategies</a>
+    <a href="#play">Play</a>
+    <a href="#about">About</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header id="top" class="hero">
+  <div class="hero-copy">
+    <div class="eyebrow">Straight from the Dating Scientist</div>
+    <h1>Play the <span class="g">game</span>. Avoid the <span class="r">games</span>.</h1>
+    <p>Charlotte's Game is a book about the early days of love, sex and romance, laid out as a board game with two players and a rulebook nobody hands you. Learn the patterns before your next move.</p>
+    <div class="btns">
+      <a class="btn btn-dark" href="#book">Get the book</a>
+      <a class="btn" href="#play">Try the judge game</a>
+    </div>
+  </div>
+  <div class="hero-art">
+    <img src="images/dating-is-a-game-logo.png" alt="Dating Is a Game logo" width="400" height="400">
+  </div>
+</header>
+
+<!-- PILLARS -->
+<section class="pillars">
+  <div class="grid">
+    <div class="card">
+      <div class="num" style="color:var(--blue)">01 · OBSERVE</div>
+      <h3>Patterns, not advice</h3>
+      <p>Success looks different for every person, so nothing here tells you what to want. It shows what tends to happen when people make certain moves.</p>
+    </div>
+    <div class="card">
+      <div class="num" style="color:var(--purple)">02 · DECODE</div>
+      <h3>Incomplete information</h3>
+      <p>Nobody sees the other person's hand. Game theory and economics explain why a text goes unanswered, why effort gets read as a signal, and why bluffs work.</p>
+    </div>
+    <div class="card">
+      <div class="num" style="color:var(--green)">03 · PLAY</div>
+      <h3>Practice before it counts</h3>
+      <p>Judge each move as <b>game</b> (honest) or <b>games</b> (exploitative) and sharpen your eye, with no one's feelings on the line.</p>
+    </div>
+  </div>
+</section>
+
+<!-- BOARD -->
+<section id="board" class="board">
+  <div style="max-width:720px">
+    <div class="eyebrow">The Board</div>
+    <h2 class="h2">Four zones. Four bases. One long way around.</h2>
+    <p class="lead">Charlotte sets the rules and Chandler plays to clear them. Every zone asks for more effort, and every level is a decision you can read about before you make it.</p>
+  </div>
+  <div class="zones">
+    <div class="zone" style="border-color:#d9d4c5">
+      <div class="name" style="color:#d9d4c5">Friend Zone</div>
+      <div class="base">The penalty box</div>
+      <p>A way back into the game, and a risky one. Roles like the Empath, the Chaperone and Sugar all ask for effort with no promise in return.</p>
+    </div>
+    <div class="zone" style="border-color:#c9b6ee">
+      <div class="name" style="color:#c9b6ee">Fan Zone</div>
+      <div class="base">Base 1 · Bait</div>
+      <p>Attention, Approach, Approval, Ask. Strangers become contacts, and likes pile up faster for her than for him.</p>
+    </div>
+    <div class="zone" style="border-color:#b4c7f5">
+      <div class="name" style="color:#b4c7f5">Fun Zone</div>
+      <div class="base">Base 2 · Date</div>
+      <p>Pursue, Plan, Promise, Provide. Real dates, real money and real intimacy, which is where both players' games overlap.</p>
+    </div>
+    <div class="zone" style="border-color:#b7e0c4">
+      <div class="name" style="color:#b7e0c4">Future Zone</div>
+      <div class="base">Bases 3 &amp; 4 · Mate, Commit</div>
+      <p>Where daters stop competing and decide whether to play with each other. The book ends when both exit the game together.</p>
+    </div>
+  </div>
+</section>
+
+<!-- STRATEGIES -->
+<section id="strategies" class="strategies">
+  <div style="max-width:620px">
+    <div class="eyebrow">Strategies</div>
+    <h2 class="h2" style="margin-bottom:0">One move at a time</h2>
+  </div>
+  <p class="lead" style="margin:16px 0 0;max-width:620px">Short reads that take a single dating move apart: what it looks like, what it signals, and why it tends to work or backfire.</p>
+  <div class="grid" style="margin-top:36px">
+    <div class="card">
+      <span class="tag red">games</span>
+      <h3>Love Bombing</h3>
+      <p>Why a flood of attention in week one feels like effort, and what it signals about week five.</p>
+    </div>
+    <div class="card">
+      <span class="tag green">game</span>
+      <h3>Honest Signaling</h3>
+      <p>Saying what you mean costs a little up front. Here is why that cost is the point.</p>
+    </div>
+    <div class="card">
+      <span class="tag red">games</span>
+      <h3>Plausible Deniability</h3>
+      <p>The vague text that keeps every door open, and who it keeps them open for.</p>
+    </div>
+    <div class="card">
+      <span class="tag green">game</span>
+      <h3>Reciprocity</h3>
+      <p>Effort that goes both ways, and how to tell when it only goes one way.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PLAY -->
+<section id="play" class="play">
+  <div class="play-copy">
+    <div class="eyebrow">Play</div>
+    <h2 class="h2"><span class="g">Game</span> or <span class="r">Games</span>?</h2>
+    <p class="lead" style="margin:0">Chandler and Charlotte move through every zone of the board. You judge each move, and your Chemistry Check shows whether you read them right. It plays on your phone in a few minutes a level.</p>
+    <!-- Replace /play/ with the game's public link once it is hosted -->
+    <a class="btn btn-dark" href="/play/" style="margin-top:28px">Start playing</a>
+  </div>
+  <div class="demo-wrap">
+    <div class="demo" id="demo">
+      <div class="lvl">Level 3 · Approach</div>
+      <p class="scene"><i>"Haha, you're so funny,"</i> Charlotte says, still scrolling her phone while Chandler waits for the second half of his story.</p>
+      <div class="choices">
+        <button class="b-red" data-pick="games">games</button>
+        <button class="b-green" data-pick="game">game</button>
+      </div>
+      <div class="result" id="result" hidden></div>
+      <button class="again" id="again" hidden>Try again</button>
+    </div>
+  </div>
+</section>
+
+<!-- BOOK -->
+<section id="book" class="book">
+  <div class="cover">
+    <img src="images/charlottes-game-cover.jpg" alt="Charlotte's Game by Tai Odunsi, book cover" width="900" height="1287" loading="lazy">
+  </div>
+  <div class="book-copy">
+    <div class="eyebrow">The Book</div>
+    <h2 class="h2">The rulebook nobody handed you</h2>
+    <p class="sub">The secret strategies of modern dating, why we play them, and how to disarm the battle of the sexes.</p>
+    <p class="lead">Charlotte's Game explains the early stages of dating with game theory and economics: missing information, asymmetric information, signals, bluffs and payoffs. It maps a dating game with four zones, four bases, a set of action cards and the secret strategies that tilt the odds.</p>
+    <p class="lead">It is not advice. It shows the patterns, so you can choose your own moves.</p>
+    <div class="btns">
+      <a class="btn btn-dark" href="https://link.amazon/B073Tc3OI" target="_blank" rel="noopener">Buy the book</a>
+      <a class="btn" href="https://www.goodreads.com/taiwrites" target="_blank" rel="noopener">Goodreads</a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="about">
+  <div class="about-inner">
+    <div class="eyebrow">About</div>
+    <h2>Not a love doctor. A Dating Scientist.</h2>
+    <p class="lead">Tai Odunsi writes and builds games about romantic decision making in the early stages of love, sex and romance. No coaching, no scripts. He studies what people do, why they do it, and what usually happens next. He is the author of Charlotte's Game and Collabetition.</p>
+    <div class="btns">
+      <a class="btn btn-dark" href="https://www.amazon.com/author/tai" target="_blank" rel="noopener">Amazon author page</a>
+      <a class="btn" href="https://www.goodreads.com/taiwrites" target="_blank" rel="noopener">Goodreads</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div>© 2026 Wizker LLC · <a href="mailto:info@datingisagame.com">info@datingisagame.com</a></div>
+  <div>Observed patterns, not advice. Play the game. Avoid the games.</div>
+</footer>
+
+<script>
+(function(){
+  var lines = {
+    games: "Good read. She gives him a polite, low-effort reply while her attention is elsewhere. That is the pattern behind games.",
+    game: "Not quite. Nothing in this moment shows honest interest: her eyes never leave the screen, so the reply is a signal that doesn't match the words."
+  };
+  var demo = document.getElementById('demo');
+  var btns = demo.querySelectorAll('[data-pick]');
+  var result = document.getElementById('result');
+  var again = document.getElementById('again');
+  btns.forEach(function(b){
+    b.addEventListener('click', function(){
+      btns.forEach(function(x){ x.disabled = true; x.classList.toggle('picked', x === b); });
+      result.textContent = lines[b.dataset.pick];
+      result.hidden = false; again.hidden = false;
+    });
+  });
+  again.addEventListener('click', function(){
+    btns.forEach(function(x){ x.disabled = false; x.classList.remove('picked'); });
+    result.hidden = true; again.hidden = true;
+  });
+})();
+</script>
+</body>
+</html>
